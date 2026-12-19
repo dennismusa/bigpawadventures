@@ -201,7 +201,7 @@ function About() {
       {/* BUTTONS */}
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
 
-        <PrimaryButton to="/safari-packages">
+        <PrimaryButton to="/packages">
           Discover Our Safaris
         </PrimaryButton>
 
@@ -502,7 +502,7 @@ function About() {
                     </p>
 
                     <Link
-                      to="/safari-packages"
+                      to="/packages"
                       className="mt-5 inline-flex items-center gap-2 border-b border-[#FF5A16]/30 pb-2 text-[10px] font-extrabold uppercase tracking-[0.13em] text-[#FF5A16] transition group-hover:gap-4"
                     >
                       Explore More
@@ -714,7 +714,7 @@ function About() {
 
           <div className="mt-11 flex flex-col justify-center gap-4 sm:flex-row">
 
-            <PrimaryButton to="/safari-packages">
+            <PrimaryButton to="/packages">
               Explore Safari Packages
             </PrimaryButton>
 

@@ -18,7 +18,7 @@ import bigpawlogo from "../assets/safarilinklogo.png";
 // BRAND SETTINGS
 // ============================================
 
-const WHATSAPP = "254747859681";
+const WHATSAPP = " 0727096078";
 const PHONE = "+254727096078";
 
 const whatsappLink = (message) =>

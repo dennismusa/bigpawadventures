@@ -58,7 +58,7 @@ const BRAND = {
   dark: "#171014",
 };
 
-const WHATSAPP_NUMBER = "254747859681";
+const WHATSAPP_NUMBER = " 0727096078";
 
 const whatsappLink = (message) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -742,7 +742,7 @@ function Home() {
 
           <div className="mt-14 text-center">
             <Link
-              to="/safari-packages"
+              to="/packages"
               className="inline-flex items-center gap-4 rounded-lg border border-[#25000F] px-8 py-4 text-sm font-bold text-[#25000F] transition hover:border-[#FF5A16] hover:bg-[#FF5A16] hover:text-white"
             >
               View All Safari Packages
@@ -813,101 +813,6 @@ function Home() {
           6. WHY CHOOSE BIGPAW
       ====================================================== */}
 
-      <section className="py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-          <div className="grid items-center gap-16 lg:grid-cols-2">
-
-            {/* LEFT CONTENT */}
-
-            <div>
-              <SectionLabel>Why Travel With BigPaw?</SectionLabel>
-
-              <h2 className="mt-5 text-4xl font-black leading-tight text-[#25000F] sm:text-5xl">
-                Your Journey.
-
-                <span className="mt-2 block text-[#FF5A16]">
-                  Our Passion.
-                </span>
-              </h2>
-
-              <p className="mt-6 text-sm leading-8 text-gray-600 sm:text-base">
-                Every traveller deserves an experience that feels special.
-                Our goal is to make planning your African adventure exciting,
-                straightforward and memorable from the first enquiry to the
-                final day of your journey.
-              </p>
-
-              <div className="mt-9 space-y-7">
-                {[
-                  {
-                    number: "01",
-                    title: "Personalised Adventures",
-                    text: "Travel experiences shaped around your interests, plans and travel style.",
-                  },
-                  {
-                    number: "02",
-                    title: "Amazing Destinations",
-                    text: "Discover remarkable wildlife destinations, coastlines and cultural experiences.",
-                  },
-                  {
-                    number: "03",
-                    title: "Memorable Experiences",
-                    text: "Make the most of every destination and return with stories worth sharing.",
-                  },
-                ].map((item) => (
-                  <div key={item.number} className="flex gap-5">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#FF5A16]/10 text-sm font-black text-[#FF5A16]">
-                      {item.number}
-                    </div>
-
-                    <div>
-                      <h3 className="font-extrabold text-[#25000F]">
-                        {item.title}
-                      </h3>
-
-                      <p className="mt-2 text-sm leading-7 text-gray-500">
-                        {item.text}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <Link
-                to="/about"
-                className="mt-10 inline-flex items-center gap-3 rounded-lg bg-[#25000F] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#FF5A16]"
-              >
-                Learn More About Us
-                <span>→</span>
-              </Link>
-            </div>
-
-            {/* RIGHT IMAGE */}
-
-            <div className="relative">
-              <div className="h-[450px] overflow-hidden rounded-2xl shadow-2xl sm:h-[570px]">
-                <img
-                  src={image16}
-                  alt="African safari experience"
-                  className="h-full w-full object-cover transition duration-700 hover:scale-105"
-                />
-              </div>
-
-              <div className="absolute -bottom-7 -left-4 max-w-[260px] rounded-xl bg-[#FF5A16] p-6 text-white shadow-2xl sm:-left-8">
-                <p className="text-2xl font-black leading-tight">
-                  Make Every Journey Count.
-                </p>
-
-                <p className="mt-2 text-xs leading-6 text-white/80">
-                  Explore. Experience. Create Memories.
-                </p>
-              </div>
-
-              <div className="absolute -right-3 -top-4 h-28 w-28 rounded-full border-[12px] border-[#FFA51F]/20 sm:-right-5 sm:-top-5 sm:h-36 sm:w-36" />
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* ======================================================
           7. HOW IT WORKS
@@ -1016,6 +921,210 @@ function Home() {
           </div>
         </div>
       </section>
+
+
+
+<section className="relative overflow-hidden bg-[#F5F1EA] py-24 sm:py-28">
+
+  {/* Background decoration */}
+  <div className="pointer-events-none absolute -left-40 top-0 h-[450px] w-[450px] rounded-full bg-[#E7D8C5]/50 blur-[100px]" />
+  <div className="pointer-events-none absolute -right-40 bottom-0 h-[400px] w-[400px] rounded-full bg-[#FFB04A]/15 blur-[100px]" />
+
+  <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+
+    {/* Section heading */}
+    <div className="mb-16 grid items-end gap-8 lg:grid-cols-2">
+
+      <div>
+        <span className="inline-flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.3em] text-[#C65A25]">
+          <span className="h-[2px] w-10 bg-[#C65A25]" />
+          Stories From The Wild
+        </span>
+
+        <h2 className="mt-6 font-serif text-4xl font-bold leading-[1.12] text-[#25000F] sm:text-5xl lg:text-6xl">
+          Memories That
+          <span className="block italic text-[#C65A25]">
+            Speak For Themselves.
+          </span>
+        </h2>
+      </div>
+
+      <div className="lg:pb-2">
+        <p className="max-w-xl text-sm leading-8 text-[#62564F] sm:text-base">
+          Every adventure leaves behind a story. From unforgettable wildlife
+          encounters to exceptional hospitality, discover the experiences
+          travelers share about their journeys with Big Paw Adventures.
+        </p>
+
+        <div className="mt-6 flex items-center gap-3">
+          <div className="flex -space-x-2">
+            {["B", "A", "T", "S"].map((letter, index) => (
+              <div
+                key={index}
+                className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#F5F1EA] bg-[#25000F] text-xs font-bold text-[#FFB04A]"
+              >
+                {letter}
+              </div>
+            ))}
+          </div>
+          <span className="text-xs font-semibold text-[#74675F]">
+            Every traveler has a story to tell
+          </span>
+        </div>
+      </div>
+    </div>
+
+    {/* Review layout */}
+    <div className="grid gap-6 lg:grid-cols-3">
+
+      {/* Featured review */}
+      <div className="relative flex min-h-[380px] flex-col justify-between overflow-hidden rounded-[30px] bg-[#25000F] p-8 text-white shadow-xl sm:p-10 lg:col-span-2">
+
+        <div className="pointer-events-none absolute -right-12 -top-16 h-64 w-64 rounded-full border-[35px] border-white/[0.04]" />
+        <div className="pointer-events-none absolute -bottom-24 right-20 h-64 w-64 rounded-full bg-[#FF5A16]/10 blur-3xl" />
+
+        <div className="relative">
+          <div className="flex items-center justify-between">
+            <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#FFB04A]">
+              Guest Experience
+            </span>
+            <span className="font-serif text-7xl leading-none text-[#FFB04A]/50">
+              “
+            </span>
+          </div>
+
+          <div className="mt-7 flex gap-1 text-[#FFB04A]">
+            {[1, 2, 3, 4, 5].map((star) => (
+              <span key={star} className="text-lg">★</span>
+            ))}
+          </div>
+
+          <blockquote className="mt-6 max-w-2xl font-serif text-2xl leading-relaxed text-white sm:text-3xl">
+            "Add an authentic customer testimonial describing an unforgettable
+            experience with Big Paw Adventures."
+          </blockquote>
+        </div>
+
+        <div className="relative mt-10 flex items-center gap-4 border-t border-white/15 pt-6">
+          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FF5A16] font-bold text-white">
+            C
+          </div>
+          <div>
+            <p className="text-sm font-bold text-white">Customer Name</p>
+            <p className="mt-1 text-xs text-white/50">Customer Location</p>
+          </div>
+          <span className="ml-auto text-xs font-semibold uppercase tracking-widest text-[#FFB04A]">
+            Big Paw Adventures
+          </span>
+        </div>
+      </div>
+
+      {/* Second review */}
+      <div className="flex flex-col justify-between rounded-[30px] border border-[#E6DCCF] bg-white p-8 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-xl sm:p-9">
+
+        <div>
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#A58C78]">
+              Traveler Story
+            </span>
+            <span className="text-4xl text-[#FFB04A]">“</span>
+          </div>
+
+          <div className="mt-5 flex gap-1 text-[#F5A623]">
+            {[1, 2, 3, 4, 5].map((star) => (
+              <span key={star}>★</span>
+            ))}
+          </div>
+
+          <p className="mt-6 font-serif text-xl leading-relaxed text-[#25000F]">
+            "Add genuine feedback about the service, safari arrangements and
+            overall travel experience."
+          </p>
+        </div>
+
+        <div className="mt-9 border-t border-[#EEE8E0] pt-6">
+          <p className="text-sm font-bold text-[#25000F]">Customer Name</p>
+          <p className="mt-1 text-xs text-[#9A8D82]">Customer Location</p>
+        </div>
+      </div>
+
+      {/* Third review */}
+      <div className="flex flex-col justify-between rounded-[30px] border border-[#E6DCCF] bg-white p-8 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-xl sm:p-9">
+
+        <div>
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#A58C78]">
+              Guest Feedback
+            </span>
+            <span className="text-4xl text-[#FFB04A]">“</span>
+          </div>
+
+          <div className="mt-5 flex gap-1 text-[#F5A623]">
+            {[1, 2, 3, 4, 5].map((star) => (
+              <span key={star}>★</span>
+            ))}
+          </div>
+
+          <p className="mt-6 font-serif text-xl leading-relaxed text-[#25000F]">
+            "Add an authentic review from a traveler who enjoyed an adventure
+            with Big Paw Adventures."
+          </p>
+        </div>
+
+        <div className="mt-9 border-t border-[#EEE8E0] pt-6">
+          <p className="text-sm font-bold text-[#25000F]">Customer Name</p>
+          <p className="mt-1 text-xs text-[#9A8D82]">Customer Location</p>
+        </div>
+      </div>
+
+      {/* Review invitation card */}
+      <div className="relative flex flex-col justify-between overflow-hidden rounded-[30px] bg-[#E9DFD2] p-8 sm:p-9 lg:col-span-2">
+
+        <div className="pointer-events-none absolute -bottom-24 -right-10 h-72 w-72 rounded-full border-[35px] border-white/40" />
+
+        <div className="relative">
+          <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#B75A2A]">
+            Your Story Matters
+          </span>
+
+          <h3 className="mt-5 max-w-lg font-serif text-3xl font-bold leading-tight text-[#25000F] sm:text-4xl">
+            Have You Experienced The Big Paw Difference?
+          </h3>
+
+          <p className="mt-5 max-w-lg text-sm leading-7 text-[#6C5B4D]">
+            Your experience could inspire someone's next great adventure.
+            Share your journey and let the world hear your story.
+          </p>
+        </div>
+
+        <div className="relative mt-9">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Big+Paw+Adventures+Nairobi"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-4 rounded-full bg-[#25000F] px-7 py-4 text-xs font-bold uppercase tracking-[0.15em] text-white transition-all duration-300 hover:bg-[#C65A25] hover:shadow-xl"
+          >
+            Share Your Experience
+            <span className="text-lg text-[#FFB04A]">↗</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    {/* Bottom statement */}
+    <div className="mt-14 flex flex-col items-center justify-between gap-5 border-t border-[#DCD1C5] pt-8 text-center sm:flex-row sm:text-left">
+      <p className="font-serif text-lg italic text-[#25000F]">
+        We don't count moments. We make moments count.
+      </p>
+
+      <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#A58C78]">
+        Big Paw Adventure Safaris
+      </span>
+    </div>
+
+  </div>
+</section>
 
       {/* ======================================================
           9. FOOTER

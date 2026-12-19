@@ -6,7 +6,7 @@ import {
   ArrowRight,  Compass, MessageCircle,ArrowUpRight,Send,Globe, Heart,  CheckCircle2,  Music2,  MapPin,  Phone,  Mail,  } from "lucide-react";
 
 
-const WHATSAPP_NUMBER = "254747859681";
+const WHATSAPP_NUMBER = " 0727096078";
 
 const whatsappLink = (message) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -55,13 +55,13 @@ Thank you.
     window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
   };
 
-  const contactDetails = [
+  const contactDetails = [                 
     {
       icon: Phone,
       title: "Call Us",
-      detail: "+254 747 859 681",
+      detail: "+254727096078",
       secondDetail: "+254 720 859 681",
-      link: "tel:+254747859681",
+      link: "tel:0727096078",
       description: "Speak with our safari team.",
     },
     {

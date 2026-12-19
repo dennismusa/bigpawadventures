@@ -10,10 +10,11 @@ import {
   Mountain,
   Binoculars,
   Sun,
-  
+  MessageCircle,
+  MapPin, Phone, Mail,
   ShieldCheck,
   Sparkles,
-  MoveUpRight,
+  //MoveUpRight,
 } from "lucide-react";
 
 import mara1 from "../assets/mara1.jpg";
@@ -893,178 +894,119 @@ function Maasaimara() {
           BIGPAW PREMIUM FOOTER
       ====================================================== */}
 
-      <footer className="bg-[#100C10] text-white">
-
-        <div className="mx-auto max-w-[1400px] px-5 py-16 sm:px-10 lg:px-16">
-
-          <div className="grid gap-12 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_0.8fr_1fr]">
-
+      {/* FOOTER */}
+      <footer className="bg-[#101010] px-6 pb-8 pt-16 text-white sm:px-10 lg:px-12">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-4">
             {/* BRAND */}
-            <div>
-
+            <div className="lg:col-span-2">
               <Link to="/" className="inline-block">
-                <h2 className="font-serif text-4xl font-bold tracking-tight text-white">
-                  BigPaw<span className="text-[#FF7A1A]">.</span>
-                </h2>
+                <span className="font-serif text-3xl font-bold tracking-tight text-white">
+                  BIGPAW
+                  <span className="text-[#FF7A1A]">.</span>
+                </span>
 
-                <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.35em] text-[#FFA51F]">
+                <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.3em] text-[#FFA51F]">
                   Adventure Safaris
-                </p>
+                </span>
               </Link>
 
-              <p className="mt-6 max-w-sm text-sm leading-8 text-white/45">
-                We don't count moments. We make moments count.
-                Discover Africa through unforgettable adventures,
-                remarkable wildlife and meaningful experiences.
+              <p className="mt-6 max-w-md text-sm leading-8 text-white/55">
+                Discover the beauty of Africa with BigPaw Adventure Safaris.
+                We create memorable journeys through wildlife destinations,
+                scenic landscapes and authentic travel experiences.
               </p>
 
-              <div className="mt-7 inline-flex items-center gap-3 border-l-2 border-[#FF7A1A] pl-4">
-                <p className="max-w-[220px] text-xs italic leading-6 text-white/55">
-                  Discover the extraordinary. Experience the wild.
-                </p>
-              </div>
-
+              <p className="mt-5 max-w-md font-serif text-base italic text-[#FFA51F]">
+                "We don't count moments. We make moments count."
+              </p>
             </div>
 
-
-            {/* EXPLORE */}
+            {/* QUICK LINKS */}
             <div>
-              <h3 className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#FFA51F]">
+              <h3 className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#FFA51F]">
                 Explore
               </h3>
 
-              <div className="mt-7 space-y-4">
+              <div className="mt-6 flex flex-col gap-4 text-sm text-white/65">
                 {[
                   ["Home", "/"],
                   ["About Us", "/about"],
-                  ["Safari Packages", "/safaris"],
-                  ["Destinations", "/destinations"],
-                  ["Contact Us", "/contact"],
-                ].map(([label, to]) => (
+                  ["Safaris", "/safaris"],
+                  ["Gallery", "/Gallery"],
+                  ["Contact", "/contact"],
+                ].map(([label, path]) => (
                   <Link
                     key={label}
-                    to={to}
-                    className="group flex items-center gap-2 text-sm text-white/50 transition hover:text-[#FFA51F]"
+                    to={path}
+                    className="w-fit transition hover:translate-x-1 hover:text-[#FFA51F]"
                   >
-                    <span>{label}</span>
-                    <ArrowUpRight
-                      size={13}
-                      className="opacity-0 transition group-hover:opacity-100"
-                    />
+                    {label}
                   </Link>
                 ))}
               </div>
             </div>
 
-
-            {/* DESTINATIONS */}
-            <div>
-              <h3 className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#FFA51F]">
-                Destinations
-              </h3>
-
-              <div className="mt-7 space-y-4">
-                {[
-                  "Maasai Mara",
-                  "Amboseli",
-                  "Lake Nakuru",
-                  "Serengeti",
-                  "Mount Kilimanjaro",
-                  "Zanzibar",
-                ].map((item) => (
-                  <p key={item} className="text-sm text-white/50">
-                    {item}
-                  </p>
-                ))}
-              </div>
-            </div>
-
-
             {/* CONTACT */}
             <div>
-              <h3 className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#FFA51F]">
-                Get In Touch
+              <h3 className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#FFA51F]">
+                Get in Touch
               </h3>
 
-              <div className="mt-7 space-y-6">
-
-                <div>
-                  <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/30">
-                    Location
-                  </p>
-                  <p className="mt-2 text-sm text-white/65">
-                    Nairobi, Kenya
-                  </p>
-                </div>
-
-                <div>
-                  <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/30">
-                    Email
-                  </p>
-                  <a
-                    href="mailto:bigpawadventures@gmail.com"
-                    className="mt-2 block break-all text-sm text-white/65 transition hover:text-[#FFA51F]"
-                  >
-                    bigpawadventures@gmail.com
-                  </a>
-                </div>
-
-                <div>
-                  <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/30">
-                    Call Us
-                  </p>
-
-                  <a
-                    href="tel:+254747859681"
-                    className="mt-2 block text-sm text-white/65 transition hover:text-[#FFA51F]"
-                  >
-                    +254 747 859 681
-                  </a>
-
-                  <a
-                    href="tel:+254720859681"
-                    className="mt-2 block text-sm text-white/65 transition hover:text-[#FFA51F]"
-                  >
-                    +254 720 859 681
-                  </a>
-                </div>
-
+              <div className="mt-6 space-y-5 text-sm text-white/65">
                 <a
-                  href={whatsappLink("Hello BigPaw Adventure Safaris, I would like to make an enquiry.")}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 rounded-full bg-[#FF7A1A] px-6 py-3 text-xs font-bold text-white transition hover:bg-[#FFA51F]"
+                  href="tel:+254747859681"
+                  className="flex items-center gap-3 transition hover:text-[#FFA51F]"
                 >
-                  WhatsApp BigPaw
-                  <ArrowUpRight size={15} />
+                  <Phone size={17} className="shrink-0 text-[#FF7A1A]" />
+                  +254727096078
                 </a>
 
+                <a
+                  href="tel:+254720859681"
+                  className="flex items-center gap-3 transition hover:text-[#FFA51F]"
+                >
+                  <Phone size={17} className="shrink-0 text-[#FF7A1A]" />
+                  +254 720 859681
+                </a>
+
+                <a
+                  href="mailto:bigpawadventures@gmail.com"
+                  className="flex items-start gap-3 transition hover:text-[#FFA51F]"
+                >
+                  <Mail
+                    size={17}
+                    className="mt-0.5 shrink-0 text-[#FF7A1A]"
+                  />
+                  <span className="break-all">
+                    bigpawadventures@gmail.com
+                  </span>
+                </a>
+
+                <div className="flex items-center gap-3">
+                  <MapPin size={17} className="shrink-0 text-[#FF7A1A]" />
+                  Nairobi, Kenya
+                </div>
               </div>
             </div>
-
           </div>
 
-
-          {/* FOOTER BOTTOM */}
-          <div className="flex flex-col justify-between gap-5 pt-8 md:flex-row md:items-center">
-
-            <p className="text-xs text-white/30">
-              © {new Date().getFullYear()} BigPaw Adventure Safaris. All rights reserved.
+          <div className="flex flex-col justify-between gap-4 pt-7 text-xs text-white/40 sm:flex-row sm:items-center">
+            <p>
+              © {new Date().getFullYear()} BigPaw Adventure Safaris. All
+              rights reserved.
             </p>
 
-            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/35">
-              We Don't Count Moments. We Make Moments Count.
-            </p>
-
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 text-xs font-bold text-[#FFA51F] transition hover:text-white"
+            <a
+              href="https://wa.me/254747859681"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-bold text-[#FFA51F] transition hover:text-white"
             >
-              Plan Your Safari <MoveUpRight size={14} />
-            </Link>
-
+              <MessageCircle size={15} />
+              Connect with BigPaw
+            </a>
           </div>
-
         </div>
       </footer>
 

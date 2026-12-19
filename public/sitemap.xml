@@ -1,206 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset
-    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <!-- =========================================================
-         DAFFAR TOURS AND TRAVEL — XML SITEMAP
-         https://daffar.co.ke
-         ========================================================= -->
-
-    <!-- Home -->
+    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:image="http://www.google.com/schemas/sitemaps-image/1.1"
+    
+    
     <url>
-        <loc>https://daffar.co.ke/</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
-
-    <!-- About -->
-    <url>
-        <loc>https://daffar.co.ke/about</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Safaris -->
-    <url>
-        <loc>https://daffar.co.ke/safaris</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Safari Categories -->
-    <url>
-        <loc>https://daffar.co.ke/tailor-made-safaris</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+    <loc>https://www.bigpawadventuresafaris.com/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekkly</changefreq>
+    <priority>1.0</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/honeymoon-safaris</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+    <loc>https://www.bigpawadventuresafaris.com/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/wildebeest-safaris</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+    <loc>https://www.bigpawadventuresafaris.com/safaris</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/birding-safaris</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+    <loc>https://www.bigpawadventuresafaris.com/gallery</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/photography-safaris</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+    <loc>https://www.bigpawadventuresafaris.com/contact</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/beach-holidays</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+    <loc>https:www.bigpawadventuresafaris.com/maasaimara</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/mountain-trekking</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <!-- =========================================================
-         DESTINATIONS
-         ========================================================= -->
-
-    <!-- Kenya -->
-    <url>
-        <loc>https://daffar.co.ke/maasai-mara</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+    <loc>https:www.bigpawadventuresafaris.com/lakenakuru</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/lake-nakuru</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+    <loc>https:www.bigpawaventuresafaris.com/amboseli</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/amboseli</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Tanzania -->
-    <url>
-        <loc>https://daffar.co.ke/serengeti</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+    <loc>https:www.bigpawadventuresafaris.com/mountkenya</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/ngorongoro</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+    <loc>https:www.bigpawadventuresafaris.com/serengeti</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://daffar.co.ke/tarangire</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Beach -->
+    <loc>https:www.bigpawadventuresafaris.com/mountkilimanjaro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <url>
-        <loc>https://daffar.co.ke/diani</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
 
     <url>
-        <loc>https://daffar.co.ke/zanzibar</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Mountains -->
+    <loc>https:www.bigpawadvnturesafaris.com/zanzibar</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <url>
-        <loc>https://daffar.co.ke/mount-kenya</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
 
     <url>
-        <loc>https://daffar.co.ke/mount-kilimanjaro</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- =========================================================
-         GALLERY
-         ========================================================= -->
+    <loc>https:www.bigpawadventuresafaris.com/diani</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <url>
 
     <url>
-        <loc>https://daffar.co.ke/gallery</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
+    <loc>https:www.bigpawadventuresafaris.com/mountkenya</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
 
-    <!-- =========================================================
-         COMMUNITY
-         ========================================================= -->
+    </urlset>
 
-    <url>
-        <loc>https://daffar.co.ke/community</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <!-- =========================================================
-         BLOG
-         ========================================================= -->
-
-    <url>
-        <loc>https://daffar.co.ke/blog</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- =========================================================
-         CONTACT
-         ========================================================= -->
-
-    <url>
-        <loc>https://daffar.co.ke/contact</loc>
-        <lastmod>2026-09-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-</urlset>
+    

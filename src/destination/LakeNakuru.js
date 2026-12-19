@@ -679,6 +679,7 @@ export default function LakeNakuru() {
                   BIGPAW
                   <span className="text-[#FF7A1A]">.</span>
                 </span>
+
                 <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.3em] text-[#FFA51F]">
                   Adventure Safaris
                 </span>
@@ -706,7 +707,7 @@ export default function LakeNakuru() {
                   ["Home", "/"],
                   ["About Us", "/about"],
                   ["Safaris", "/safaris"],
-                  ["Activities", "/activities"],
+                  ["Gallery", "/Gallery"],
                   ["Contact", "/contact"],
                 ].map(([label, path]) => (
                   <Link

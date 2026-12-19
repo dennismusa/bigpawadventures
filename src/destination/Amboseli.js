@@ -719,7 +719,7 @@ export default function Amboseli() {
                   ["Home", "/"],
                   ["About Us", "/about"],
                   ["Safaris", "/safaris"],
-                  ["Activities", "/activities"],
+                  ["Gallery", "/Gallery"],
                   ["Contact", "/contact"],
                 ].map(([label, path]) => (
                   <Link

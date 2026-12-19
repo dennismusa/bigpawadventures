@@ -845,120 +845,122 @@ export default function Serengeti() {
       </section>
 
       {/* FOOTER */}
-      <footer className="bg-[#101010] px-6 pb-8 pt-16 text-white sm:px-10 lg:px-12">
-        <div className="mx-auto max-w-7xl">
-          <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-4">
-            {/* BRAND */}
-            <div className="lg:col-span-2">
-              <Link to="/" className="inline-block">
-                <span className="font-serif text-3xl font-bold tracking-tight text-white">
-                  BIGPAW
-                  <span className="text-[#FF7A1A]">.</span>
-                </span>
-
-                <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.3em] text-[#FFA51F]">
-                  Adventure Safaris
-                </span>
-              </Link>
-
-              <p className="mt-6 max-w-md text-sm leading-8 text-white/55">
-                Discover the beauty of Africa with BigPaw Adventure Safaris.
-                We create memorable journeys through wildlife destinations,
-                scenic landscapes and authentic travel experiences.
-              </p>
-
-              <p className="mt-5 max-w-md font-serif text-base italic text-[#FFA51F]">
-                "We don't count moments. We make moments count."
-              </p>
-            </div>
-
-            {/* QUICK LINKS */}
-            <div>
-              <h3 className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#FFA51F]">
-                Explore
-              </h3>
-
-              <div className="mt-6 flex flex-col gap-4 text-sm text-white/65">
-                {[
-                  ["Home", "/"],
-                  ["About Us", "/about"],
-                  ["Safaris", "/safaris"],
-                  ["Activities", "/activities"],
-                  ["Contact", "/contact"],
-                ].map(([label, path]) => (
-                  <Link
-                    key={label}
-                    to={path}
-                    className="w-fit transition hover:translate-x-1 hover:text-[#FFA51F]"
-                  >
-                    {label}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            {/* CONTACT */}
-            <div>
-              <h3 className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#FFA51F]">
-                Get in Touch
-              </h3>
-
-              <div className="mt-6 space-y-5 text-sm text-white/65">
-                <a
-                  href="tel:+254747859681"
-                  className="flex items-center gap-3 transition hover:text-[#FFA51F]"
-                >
-                  <Phone size={17} className="shrink-0 text-[#FF7A1A]" />
-                  +254727096078
-                </a>
-
-                <a
-                  href="tel:+254720859681"
-                  className="flex items-center gap-3 transition hover:text-[#FFA51F]"
-                >
-                  <Phone size={17} className="shrink-0 text-[#FF7A1A]" />
-                  +254 720 859681
-                </a>
-
-                <a
-                  href="mailto:bigpawadventures@gmail.com"
-                  className="flex items-start gap-3 transition hover:text-[#FFA51F]"
-                >
-                  <Mail
-                    size={17}
-                    className="mt-0.5 shrink-0 text-[#FF7A1A]"
-                  />
-                  <span className="break-all">
-                    bigpawadventures@gmail.com
-                  </span>
-                </a>
-
-                <div className="flex items-center gap-3">
-                  <MapPin size={17} className="shrink-0 text-[#FF7A1A]" />
-                  Nairobi, Kenya
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex flex-col justify-between gap-4 pt-7 text-xs text-white/40 sm:flex-row sm:items-center">
-            <p>
-              © {new Date().getFullYear()} BigPaw Adventure Safaris. All
-              rights reserved.
-            </p>
-
-            <a
-              href="https://wa.me/254747859681"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-bold text-[#FFA51F] transition hover:text-white"
-            >
-              <MessageCircle size={15} />
-              Connect with BigPaw
-            </a>
-          </div>
-        </div>
-      </footer>
+ 
+       {/* FOOTER */}
+       <footer className="bg-[#101010] px-6 pb-8 pt-16 text-white sm:px-10 lg:px-12">
+         <div className="mx-auto max-w-7xl">
+           <div className="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-4">
+             {/* BRAND */}
+             <div className="lg:col-span-2">
+               <Link to="/" className="inline-block">
+                 <span className="font-serif text-3xl font-bold tracking-tight text-white">
+                   BIGPAW
+                   <span className="text-[#FF7A1A]">.</span>
+                 </span>
+ 
+                 <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.3em] text-[#FFA51F]">
+                   Adventure Safaris
+                 </span>
+               </Link>
+ 
+               <p className="mt-6 max-w-md text-sm leading-8 text-white/55">
+                 Discover the beauty of Africa with BigPaw Adventure Safaris.
+                 We create memorable journeys through wildlife destinations,
+                 scenic landscapes and authentic travel experiences.
+               </p>
+ 
+               <p className="mt-5 max-w-md font-serif text-base italic text-[#FFA51F]">
+                 "We don't count moments. We make moments count."
+               </p>
+             </div>
+ 
+             {/* QUICK LINKS */}
+             <div>
+               <h3 className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#FFA51F]">
+                 Explore
+               </h3>
+ 
+               <div className="mt-6 flex flex-col gap-4 text-sm text-white/65">
+                 {[
+                   ["Home", "/"],
+                   ["About Us", "/about"],
+                   ["Safaris", "/safaris"],
+                   ["Gallery", "/Gallery"],
+                   ["Contact", "/contact"],
+                 ].map(([label, path]) => (
+                   <Link
+                     key={label}
+                     to={path}
+                     className="w-fit transition hover:translate-x-1 hover:text-[#FFA51F]"
+                   >
+                     {label}
+                   </Link>
+                 ))}
+               </div>
+             </div>
+ 
+             {/* CONTACT */}
+             <div>
+               <h3 className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#FFA51F]">
+                 Get in Touch
+               </h3>
+ 
+               <div className="mt-6 space-y-5 text-sm text-white/65">
+                 <a
+                   href="tel:+254747859681"
+                   className="flex items-center gap-3 transition hover:text-[#FFA51F]"
+                 >
+                   <Phone size={17} className="shrink-0 text-[#FF7A1A]" />
+                   +254727096078
+                 </a>
+ 
+                 <a
+                   href="tel:+254720859681"
+                   className="flex items-center gap-3 transition hover:text-[#FFA51F]"
+                 >
+                   <Phone size={17} className="shrink-0 text-[#FF7A1A]" />
+                   +254 720 859681
+                 </a>
+ 
+                 <a
+                   href="mailto:bigpawadventures@gmail.com"
+                   className="flex items-start gap-3 transition hover:text-[#FFA51F]"
+                 >
+                   <Mail
+                     size={17}
+                     className="mt-0.5 shrink-0 text-[#FF7A1A]"
+                   />
+                   <span className="break-all">
+                     bigpawadventures@gmail.com
+                   </span>
+                 </a>
+ 
+                 <div className="flex items-center gap-3">
+                   <MapPin size={17} className="shrink-0 text-[#FF7A1A]" />
+                   Nairobi, Kenya
+                 </div>
+               </div>
+             </div>
+           </div>
+ 
+           <div className="flex flex-col justify-between gap-4 pt-7 text-xs text-white/40 sm:flex-row sm:items-center">
+             <p>
+               © {new Date().getFullYear()} BigPaw Adventure Safaris. All
+               rights reserved.
+             </p>
+ 
+             <a
+               href="https://wa.me/254747859681"
+               target="_blank"
+               rel="noopener noreferrer"
+               className="inline-flex items-center gap-2 font-bold text-[#FFA51F] transition hover:text-white"
+             >
+               <MessageCircle size={15} />
+               Connect with BigPaw
+             </a>
+           </div>
+         </div>
+       </footer>
     </main>
   );
 }
