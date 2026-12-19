@@ -1,3 +1,5 @@
+/* eslint-disable no-unused-vars */
+/* eslint-disable no-template-curly-in-string */
 import { Transition } from "@headlessui/react";
 import react,{Children, useState} from "react";
 
