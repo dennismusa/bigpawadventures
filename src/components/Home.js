@@ -58,7 +58,7 @@ const BRAND = {
   dark: "#171014",
 };
 
-const WHATSAPP_NUMBER = " 0727096078";
+const WHATSAPP_NUMBER = "254727096078";
 
 const whatsappLink = (message) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -740,15 +740,7 @@ function Home() {
             ))}
           </div>
 
-          <div className="mt-14 text-center">
-            <Link
-              to="/packages"
-              className="inline-flex items-center gap-4 rounded-lg border border-[#25000F] px-8 py-4 text-sm font-bold text-[#25000F] transition hover:border-[#FF5A16] hover:bg-[#FF5A16] hover:text-white"
-            >
-              View All Safari Packages
-              <span className="text-lg">→</span>
-            </Link>
-          </div>
+          
         </div>
       </section>
 

@@ -2,7 +2,7 @@
 import React from "react";
 
 export default function WhatsAppButton() {
-  const phoneNumber = " 0727096078";
+  const phoneNumber = "254727096078";
 
   const message = encodeURIComponent(
     "Hello Bigpaw Tours, I would like to book a tour. Please share your available packages and prices."

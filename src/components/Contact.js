@@ -6,7 +6,7 @@ import {
   ArrowRight,  Compass, MessageCircle,ArrowUpRight,Send,Globe, Heart,  CheckCircle2,  Music2,  MapPin,  Phone,  Mail,  } from "lucide-react";
 
 
-const WHATSAPP_NUMBER = " 0727096078";
+const WHATSAPP_NUMBER = "254727096078";
 
 const whatsappLink = (message) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;

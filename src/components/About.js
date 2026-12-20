@@ -2,7 +2,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import {
-  ArrowRight,  Compass,  Heart,  ShieldCheck,  Globe2,  Mountain,  Camera,  Binoculars,  Waves,  Sparkles,  Users,  Leaf,  CheckCircle2,  Music2,  MapPin,  Phone,  Mail,  MoveUpRight,} from "lucide-react";
+  ArrowRight,  Compass,  Heart,  ShieldCheck,  Globe2,  Mountain,  Camera,  Binoculars,  Waves,  Sparkles,  Users,  Leaf,  CheckCircle2,  Music2,  MapPin,  Phone,  Mail,  } from "lucide-react";
 
 // ============================================
 // IMAGES
@@ -199,21 +199,7 @@ function About() {
       </p>
 
       {/* BUTTONS */}
-      <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-
-        <PrimaryButton to="/packages">
-          Discover Our Safaris
-        </PrimaryButton>
-
-        <Link
-          to="/contact"
-          className="inline-flex min-h-[50px] items-center justify-center gap-3 rounded-lg border border-white/50 bg-white/10 px-7 py-3 text-[10px] font-extrabold uppercase tracking-[0.12em] text-white backdrop-blur-md transition duration-300 hover:border-white hover:bg-white hover:text-[#171014]"
-        >
-          Get To Know Us
-          <MoveUpRight size={16} />
-        </Link>
-
-      </div>
+      
 
     </div>
   </div>
@@ -501,13 +487,6 @@ function About() {
                       {experience.description}
                     </p>
 
-                    <Link
-                      to="/packages"
-                      className="mt-5 inline-flex items-center gap-2 border-b border-[#FF5A16]/30 pb-2 text-[10px] font-extrabold uppercase tracking-[0.13em] text-[#FF5A16] transition group-hover:gap-4"
-                    >
-                      Explore More
-                      <ArrowRight size={15} />
-                    </Link>
 
                   </div>
                 </article>
@@ -714,9 +693,7 @@ function About() {
 
           <div className="mt-11 flex flex-col justify-center gap-4 sm:flex-row">
 
-            <PrimaryButton to="/packages">
-              Explore Safari Packages
-            </PrimaryButton>
+            
 
             <a
               href={whatsappLink(
@@ -812,7 +789,7 @@ function About() {
           ["About Us", "/about"],
           ["Destinations", "/"],
           ["Gallery", "/gallery"],
-          ["Safari Packages", "/packages"],
+          
           ["Contact Us", "/contact"],
         ].map(([name, path]) => (
           <li key={name}>
